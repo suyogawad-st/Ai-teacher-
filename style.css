@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0d1117;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  width: 100%;
+  max-width: 650px;
+  min-height: 100vh;
+  margin: auto;
+  padding-bottom: 30px;
+}
+
+header {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  padding: 20px;
+  background: #161b22;
+}
+
+.bot {
+  font-size: 42px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+header p {
+  margin: 5px 0 0;
+  color: #9da7b3;
+}
+
+.progressBox {
+  height: 7px;
+  background: #30363d;
+}
+
+#progress {
+  height: 100%;
+  width: 0%;
+  background: #35d07f;
+  transition: .4s;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 18px;
+  color: #9da7b3;
+  font-size: 14px;
+}
+
+.card {
+  margin: 10px 15px;
+  padding: 22px;
+  background: #161b22;
+  border-radius: 20px;
+  min-height: 480px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #30363d;
+  font-size: 12px;
+}
+
+h2 {
+  font-size: 28px;
+  margin: 18px 0;
+}
+
+#content {
+  line-height: 1.7;
+  font-size: 17px;
+}
+
+.definition {
+  border-left: 4px solid #35d07f;
+  padding: 12px;
+  background: #20262e;
+  margin: 15px 0;
+}
+
+.reaction {
+  padding: 16px 10px;
+  margin: 15px 0;
+  background: #090c10;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 19px;
+  overflow-x: auto;
+}
+
+.remember {
+  padding: 14px;
+  background: #292113;
+  border-radius: 12px;
+  margin-top: 15px;
+}
+
+.question {
+  padding: 14px;
+  background: #1f2630;
+  border-radius: 12px;
+  margin-top: 15px;
+}
+
+.teacherBox {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+  padding: 15px;
+  background: #20262e;
+  border-radius: 15px;
+}
+
+.avatar {
+  font-size: 30px;
+}
+
+.teacherBox p {
+  margin: 6px 0 0;
+  color: #d0d7de;
+}
+
+.controls {
+  padding: 0 15px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  border: 0;
+  border-radius: 13px;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+#start {
+  background: #35d07f;
+  color: #07140d;
+}
+
+#pause {
+  background: #30363d;
+  color: white;
+}
+
+#stop {
+  background: #b62324;
+  color: white;
+}
+
+.speed {
+  padding: 20px;
+}
+
+.speed label {
+  display: block;
+  margin-bottom: 8px;
+  color: #9da7b3;
+}
+
+input {
+  width: 100%;
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+  <title>AI Chemistry Teacher</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+
+</head>
+
+<body>
+<div class="app">
+
+  <header>
+    <div class="bot">🤖</div>
+    <div>
+      <h1>AI Chemistry Teacher</h1>
+      <p>Halogen Derivatives • Class 12</p>
+    </div>
+  </header>
+
+  <div class="progressBox">
+    <div id="progress"></div>
+  </div>
+
+  <div class="status">
+    <span id="counter">Ready</span>
+    <span id="mode">English + Hindi</span>
+  </div>
+
+  <main class="card">
+    <div class="tag" id="tag">START</div>
+
+    <h2 id="title">Halogen Derivatives</h2>
+
+    <div id="content"></div>
+
+    <div class="teacherBox">
+      <div class="avatar">🤖</div>
+      <div>
+        <b>AI Teacher</b>
+        <p id="speechText">
+          Start दबाओ और chapter automatically चलेगा.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <div class="controls">
+    <button id="start">▶ START</button>
+    <button id="pause">⏸ PAUSE</button>
+    <button id="stop">⏹ STOP</button>
+  </div>
+
+  <div class="speed">
+    <label>Voice Speed</label>
+    <input
+      id="speed"
+      type="range"
+      min="0.6"
+      max="1.2"
+      step="0.1"
+      value="0.9"
+    >
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
